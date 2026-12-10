@@ -1,8 +1,7 @@
 # ATC1441 pixlAnalyzer
+基于 PixlJs allmiibo 模拟器中 nRF52832 芯片的简易 2.4GHz 频谱分析仪
 
-Simple 2.4GHz Spectrum Analyzer based on the nRF52832 in the PixlJs allmiibo emulator
-
-This Firmware is currently compatible with the LCD and OLED variant you can get on Aliexpress for around 10-15€ it will make it a very simple battery powered 2400 - 2487MHz Spectrum Analyzer with a Waterfal like history show with little options.
+这款固件目前兼容你在 Aliexpress（速卖通）上花 10 到 15 欧元左右就能买到的 LCD 和 OLED 版本。它能让设备变成一个非常简单的电池供电 2400-2487MHz 频谱分析仪，带有类似瀑布图的历史显示功能，不过可调节的选项比较少。
 
 ![Image](AnalyzerDemo.jpg)
 
